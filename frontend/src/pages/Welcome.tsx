@@ -1066,7 +1066,7 @@ export const Welcome = () => {
                     The system is designed for experimental and educational purposes to explore the comparative capabilities 
                     of different AI autonomy levels. Results and outputs are intended for research analysis only and should 
                     not be used as the sole basis for organizational decision-making. All data processing follows ethical 
-                    research guidelines. Expected completion: December 2025.
+                    research guidelines. Expected completion: June 2025.
                   </p>
                 </div>
               </div>

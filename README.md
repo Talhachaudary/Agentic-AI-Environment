@@ -77,7 +77,7 @@ This research platform is a comprehensive tool for **comparing AI autonomy level
 | **Programme** | Bachelors of Computer Science |
 | **Institution** | Islamia University of BahawalPur |
 | **Partner** | Department of Computer Science, Islamia University of BahawalPur |
-| **Expected Completion** | December 2025 |
+| **Expected Completion** | June 2025 |
 
 ### Research Questions
 
