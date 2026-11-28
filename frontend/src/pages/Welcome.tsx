@@ -1023,7 +1023,7 @@ export const Welcome = () => {
                   </div>
                   <div className="flex items-start gap-2">
                     <span className="text-slate-500 w-20 shrink-0 font-mono">Partner</span>
-                    <span>Department of Management Studies, Islamia University of BahawalPur</span>
+                    <span>Department of Computer Science, Islamia University of BahawalPur</span>
                   </div>
                 </div>
               </div>

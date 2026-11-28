@@ -77,7 +77,7 @@ This research platform is a comprehensive tool for **comparing AI autonomy level
 | **Programme** | Master's Programme in Economics & Business Administration |
 | **Major** | International Design Business Management (IDBM) |
 | **Institution** | Islamia University of BahawalPur |
-| **Partner** | Department of Management Studies, Islamia University of BahawalPur |
+| **Partner** | Department of Computer Science, Islamia University of BahawalPur |
 | **Expected Completion** | December 2025 |
 
 ### Research Questions

@@ -1212,7 +1212,7 @@ export const SessionReportPdf: React.FC<SessionReportPdfProps> = ({ snapshot }) 
               GraphRAG · Multi-Agent Systems · Knowledge Graph · Qualitative Analysis · Agentic AI
             </Text>
             <Text style={{ fontSize: 7, color: colors.gray400, textAlign: "center" }}>
-              Islamia University of BahawalPur · Department of Management Studies
+              Islamia University of BahawalPur · Department of Computer Science
             </Text>
             <Text style={{ fontSize: 7, color: colors.gray400, marginTop: 4, textAlign: "center" }}>
               {branding.copyrightText}
