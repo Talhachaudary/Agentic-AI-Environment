@@ -74,7 +74,7 @@ This research platform is a comprehensive tool for **comparing AI autonomy level
 |-------|---------|
 | **Title** | Enhancing Qualitative Organizational Analysis through Integrated GraphRAG and Multi-Agent AI Systems |
 | **Author** | Chaudary Talha |
-| **Programme** | Master's Programme in Economics & Business Administration |
+| **Programme** | Bachelors of Computer Science |
 | **Major** | International Design Business Management (IDBM) |
 | **Institution** | Islamia University of BahawalPur |
 | **Partner** | Department of Computer Science, Islamia University of BahawalPur |

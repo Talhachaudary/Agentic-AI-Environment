@@ -1015,7 +1015,7 @@ export const Welcome = () => {
                   </div>
                   <div className="flex items-start gap-2">
                     <span className="text-slate-500 w-20 shrink-0 font-mono">Programme</span>
-                    <span>Master's Programme in Economics & Business Administration</span>
+                    <span>Bachelors of Computer Science</span>
                   </div>
                   <div className="flex items-start gap-2">
                     <span className="text-slate-500 w-20 shrink-0 font-mono">Major</span>
