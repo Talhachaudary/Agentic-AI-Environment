@@ -1018,10 +1018,6 @@ export const Welcome = () => {
                     <span>Bachelors of Computer Science</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-slate-500 w-20 shrink-0 font-mono">Major</span>
-                    <span>International Design Business Management (IDBM)</span>
-                  </div>
-                  <div className="flex items-start gap-2">
                     <span className="text-slate-500 w-20 shrink-0 font-mono">Partner</span>
                     <span>Department of Computer Science, Islamia University of BahawalPur</span>
                   </div>

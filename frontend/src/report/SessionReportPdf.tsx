@@ -1160,7 +1160,7 @@ export const SessionReportPdf: React.FC<SessionReportPdfProps> = ({ snapshot }) 
               </Text>
               <Text style={{ fontSize: 9, color: colors.gray600, marginBottom: 4 }}>
                 <Text style={{ fontWeight: 600 }}>Programme: </Text>
-                International Design Business Management (IDBM)
+                Bachelors of Computer Science
               </Text>
               <Text style={{ fontSize: 9, color: colors.gray600, marginBottom: 4 }}>
                 <Text style={{ fontWeight: 600 }}>Institution: </Text>
