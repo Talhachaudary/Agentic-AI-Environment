@@ -1015,7 +1015,7 @@ export const Welcome = () => {
                   </div>
                   <div className="flex items-start gap-2">
                     <span className="text-slate-500 w-20 shrink-0 font-mono">Programme</span>
-                    <span>Bachelors of Computer Science</span>
+                    <span>BS Computer Science</span>
                   </div>
                   <div className="flex items-start gap-2">
                     <span className="text-slate-500 w-20 shrink-0 font-mono">Partner</span>
@@ -1066,7 +1066,7 @@ export const Welcome = () => {
                     The system is designed for experimental and educational purposes to explore the comparative capabilities 
                     of different AI autonomy levels. Results and outputs are intended for research analysis only and should 
                     not be used as the sole basis for organizational decision-making. All data processing follows ethical 
-                    research guidelines. Expected completion: June 2025.
+                    research guidelines. Project status: Completed.
                   </p>
                 </div>
               </div>
@@ -1090,7 +1090,7 @@ export const Welcome = () => {
               <div className="flex items-center gap-2">
                 <div className="w-1.5 h-1.5 rounded-full bg-emerald-400/60 animate-pulse" />
                 <span className="text-[10px] font-mono text-slate-600">
-                  Research in Progress
+                  Project Completed
                 </span>
               </div>
             </div>

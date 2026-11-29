@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Research_in_Progress-yellow?style=flat-square" alt="Status" />
+  <img src="https://img.shields.io/badge/Status-Completed-green?style=flat-square" alt="Status" />
   <img src="https://img.shields.io/badge/License-All_Rights_Reserved-red?style=flat-square" alt="License" />
   <img src="https://img.shields.io/badge/Institution-Islamia_University_of_BahawalPur-blue?style=flat-square" alt="Islamia University of BahawalPur" />
 </p>
@@ -61,8 +61,10 @@
 
 This research platform is a comprehensive tool for **comparing AI autonomy levels** in organizational analysis contexts. It implements a progression from simple reactive chatbots to sophisticated GraphRAG-enhanced multi-agent systems, enabling rigorous comparative analysis of AI capabilities for qualitative research tasks.
 
+> **Repository description:** A completed BS Computer Science final-year project that provides an interactive GraphRAG-enhanced multi-agent research platform for qualitative organizational analysis.
+
 > **🎓 Academic Project**  
-> Developed as part of a Master's thesis at Islamia University of BahawalPur, focusing on how different AI autonomy levels and multi-agent architectures can enhance qualitative organizational research.
+> Developed as a Bachelor's final-year project at Islamia University of BahawalPur, focusing on how different AI autonomy levels and multi-agent architectures can enhance qualitative organizational research.
 
 ---
 
@@ -74,10 +76,10 @@ This research platform is a comprehensive tool for **comparing AI autonomy level
 |-------|---------|
 | **Title** | Enhancing Qualitative Organizational Analysis through Integrated GraphRAG and Multi-Agent AI Systems |
 | **Author** | Chaudary Talha |
-| **Programme** | Bachelors of Computer Science |
+| **Programme** | BS Computer Science |
 | **Institution** | Islamia University of BahawalPur |
 | **Partner** | Department of Computer Science, Islamia University of BahawalPur |
-| **Expected Completion** | June 2025 |
+| **Project Status** | Completed |
 
 ### Research Questions
 
@@ -598,13 +600,13 @@ We welcome contributions that align with the research goals of this project. Ple
 
 ## 📄 License
 
-**© 2024-2025 Chaudary Talha. All Rights Reserved.**
+**© 2024-2026 Chaudary Talha. All Rights Reserved.**
 
-This project is proprietary software developed as part of academic research at Islamia University of BahawalPur. See [LICENSE](LICENSE) for full terms.
+This project is owned by Chaudary Talha and was developed as a Bachelor's final-year project at Islamia University of BahawalPur. See [LICENSE](LICENSE) for full terms.
 
 **Restrictions:**
 - ❌ No redistribution without explicit permission
-- ❌ No commercial use
+- ❌ No commercial use or distribution without written permission from the owner
 - ❌ No derivative works without attribution
 - ✅ Academic citation permitted with proper attribution
 
@@ -623,6 +625,6 @@ If you reference this work in academic publications, please use the following ci
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Research-In_Progress-yellow?style=flat-square" alt="Research Status" />
+  <img src="https://img.shields.io/badge/Research-Completed-green?style=flat-square" alt="Research Status" />
   <img src="https://img.shields.io/badge/IDBM-2024--2025-blue?style=flat-square" alt="IDBM Programme" />
 </p>

@@ -837,7 +837,7 @@ export const SessionReportPdf: React.FC<SessionReportPdfProps> = ({ snapshot }) 
         <View style={styles.coverResearchBox}>
           <Text style={styles.coverResearchTitle}>Academic Research</Text>
           <Text style={styles.coverResearchText}>
-            This report is generated as part of Master's thesis research at Islamia University of BahawalPur
+            This report was generated as part of a Bachelor's final-year project at Islamia University of BahawalPur
             exploring GraphRAG-enhanced multi-agent AI systems for qualitative organizational analysis. 
             Results are for research purposes only.
           </Text>
@@ -851,7 +851,7 @@ export const SessionReportPdf: React.FC<SessionReportPdfProps> = ({ snapshot }) 
           </View>
           <View style={styles.coverFooterRight}>
             <View style={styles.coverStatusDot} />
-            <Text style={styles.coverStatusText}>Research in Progress</Text>
+            <Text style={styles.coverStatusText}>Project Completed</Text>
           </View>
         </View>
       </Page>
@@ -1141,7 +1141,7 @@ export const SessionReportPdf: React.FC<SessionReportPdfProps> = ({ snapshot }) 
               Academic Research Project
             </Text>
             <Text style={{ fontSize: 9, lineHeight: 1.6, color: colors.gray700 }}>
-              This platform is developed as part of a Master's thesis at Islamia University of BahawalPur,
+              This platform was developed as a Bachelor's final-year project at Islamia University of BahawalPur,
               exploring the integration of GraphRAG and multi-agent AI systems for qualitative organizational 
               research. The research investigates comparative capabilities across different AI autonomy levels.
             </Text>
@@ -1160,7 +1160,7 @@ export const SessionReportPdf: React.FC<SessionReportPdfProps> = ({ snapshot }) 
               </Text>
               <Text style={{ fontSize: 9, color: colors.gray600, marginBottom: 4 }}>
                 <Text style={{ fontWeight: 600 }}>Programme: </Text>
-                Bachelors of Computer Science
+                BS Computer Science
               </Text>
               <Text style={{ fontSize: 9, color: colors.gray600, marginBottom: 4 }}>
                 <Text style={{ fontWeight: 600 }}>Institution: </Text>

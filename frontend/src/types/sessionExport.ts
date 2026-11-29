@@ -175,7 +175,7 @@ export interface SessionSnapshotBranding {
 export const DEFAULT_BRANDING: SessionSnapshotBranding = {
   projectName: "AI Workforce of the Future",
   homepageUrl: undefined,
-  copyrightText: "© Chaudary Talha · Islamia University of BahawalPur IDBM Programme · Research in Progress",
+  copyrightText: "© Chaudary Talha · Islamia University of BahawalPur BS Computer Science · Project Completed",
   disclaimerText:
     "This report is generated as part of academic research at Islamia University of BahawalPur. " +
     "The platform explores GraphRAG-enhanced multi-agent AI systems for qualitative organizational analysis. " +

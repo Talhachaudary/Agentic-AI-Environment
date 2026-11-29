@@ -2772,7 +2772,7 @@ export const Design = () => {
               </div>
               <p className="text-xs text-slate-500 max-w-xl mx-auto mb-6">
                 This design system documentation is part of the research platform developed for the 
-                Master's thesis on AI autonomy levels in organizational analysis.
+                Bachelor's final-year project on AI autonomy levels in organizational analysis.
               </p>
               <div className="flex items-center justify-center gap-4">
                 <span className="text-[10px] font-mono text-slate-600">Islamia University of BahawalPur</span>

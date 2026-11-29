@@ -1,6 +1,7 @@
 {
   "name": "frontend",
   "private": true,
+  "description": "Interactive GraphRAG-enhanced multi-agent platform for comparative qualitative organizational research.",
   "version": "0.0.0",
   "type": "module",
   "scripts": {

@@ -40,7 +40,7 @@ We are committed to providing a welcoming and inclusive environment for all cont
 
 ## ⚠️ Important Notice
 
-> **This is an academic research project** developed as part of a Master's thesis at Islamia University of BahawalPur.
+> **This is an academic research project** developed as a Bachelor's final-year project at Islamia University of BahawalPur.
 
 ### Licensing Constraints
 
